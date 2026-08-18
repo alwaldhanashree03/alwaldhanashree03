@@ -1,199 +1,150 @@
-<h1 align="center">Hi, I'm Alwal DhanaShree</h1>
+# Hi, I'm Alwal DhanaShree
 
-<h3 align="center">
-Production and Operations Professional | Manufacturing | Production Planning | Process Improvement
-</h3>
-
----
+## Data Engineer | AI Engineer
 
 ## About Me
 
-I am a production and manufacturing professional with over 5 years of experience in production operations, production planning, shop-floor management, quality coordination, material management, and process improvement.
+I am a data and technology professional with experience in data engineering, analytics, machine learning, cloud computing, artificial intelligence, and production operations. I focus on building reliable, scalable, and data-driven solutions using Python, SQL, cloud platforms, modern data engineering technologies, and AI frameworks.
 
-I have hands-on experience managing day-to-day manufacturing activities, coordinating cross-functional teams, monitoring production schedules, resolving operational bottlenecks, and improving productivity, quality, safety, and material utilization.
+My background combines hands-on operational experience with technical expertise, allowing me to approach problems from both engineering and business perspectives.
 
-I am passionate about applying structured problem-solving, continuous improvement, and data-driven decision-making to build efficient, safe, and high-performing manufacturing operations.
+## Projects
 
----
+### AI RAG Document Assistant
 
-## Professional Experience
+Built an AI-powered Retrieval-Augmented Generation (RAG) document assistant using FastAPI, React, ChromaDB, SentenceTransformers, and Ollama.
 
-### Production and Manufacturing Operations
+Developed document ingestion, semantic chunking, vector embeddings, and context-aware retrieval pipelines.
 
-* Managed daily production activities to achieve production targets while maintaining quality, safety, and operational standards
-* Coordinated production schedules based on customer requirements, material availability, machine capacity, and workforce availability
-* Monitored production output, downtime, rejection, rework, scrap, and material consumption to identify operational improvement opportunities
-* Worked closely with Quality, Maintenance, Engineering, Procurement, Stores, Warehouse, Supply Chain, and Sales teams to resolve production constraints
-* Supported preventive maintenance planning and breakdown prioritization to minimize production interruptions
-* Supervised shop-floor personnel through work allocation, performance monitoring, training, and operational guidance
-* Maintained production documentation, traceability records, and management reports for operational review
+Implemented secure user authentication, document management, chat history, multi-document upload, and document-specific question answering.
 
----
+Designed the system to generate responses grounded in uploaded documents while reducing irrelevant or unsupported answers.
 
-## Production Planning and Control
+### MedGAN Studio – Distributed GAN Inference and Synthetic Medical Imaging System
 
-* Production Planning and Scheduling
-* Capacity Planning
-* Work Order Management
-* Material Requirement Planning
-* Production Monitoring
-* Inventory Coordination
-* Resource Allocation
-* Bottleneck Identification
-* Production Reporting
-* Schedule Adherence
-* Manufacturing Cost Control
-* Material Consumption Analysis
+Developed a full-stack AI medical imaging platform for generating synthetic medical images using Generative Adversarial Networks.
 
----
+Built the application using React, FastAPI, MongoDB, PyTorch, and JWT-based authentication.
 
-## Process Improvement
+Designed workflows supporting MRI, CT, X-Ray, and retinal imaging modalities.
 
-* Continuous Improvement
-* Lean Manufacturing
-* 5S Implementation
-* Kaizen
-* Root Cause Analysis
-* Corrective and Preventive Actions
-* Waste Reduction
-* Scrap and Rejection Reduction
-* Productivity Improvement
-* Downtime Reduction
-* Process Standardization
-* Standard Operating Procedures
+Implemented image-generation history, analytics, user-specific data management, and downloadable outputs.
 
----
+### RAG Benchmark with Explainability
 
-## Quality and Safety
+Developed a benchmarking framework for evaluating and comparing Retrieval-Augmented Generation strategies.
 
-* Quality Control Coordination
-* Process Compliance
-* Product Quality Monitoring
-* Rejection and Rework Analysis
-* Corrective Action Follow-up
-* Workplace Safety
-* PPE Compliance
-* Chemical Handling
-* EHS Practices
-* Shop-Floor Housekeeping
-* Manufacturing Documentation
-* Product Traceability
+Implemented semantic retrieval, hybrid BM25 and vector search, reranking, query decomposition, and retrieval threshold optimization.
 
----
+Evaluated RAG pipelines using retrieval quality, faithfulness, latency, and explainability metrics.
 
-## Supply Chain and Material Management
+Conducted experiments across hundreds of queries to analyze retrieval performance and identify effective RAG configurations.
 
-* Raw Material Planning
-* Inventory Management
-* Material Availability Monitoring
-* Procurement Coordination
-* Warehouse Coordination
-* Stores Management Coordination
-* Material Consumption Tracking
-* Production Material Planning
-* Shortage Identification
-* Supply Chain Coordination
+### Automatic License Plate Identification
 
----
+Developed a computer vision system for automatic license plate identification using YOLOv8 and EfficientNet-B7.
 
-## Leadership and Management
+Applied object detection, image preprocessing, deep learning, and computer vision techniques for vehicle license plate recognition.
 
-* Production Team Supervision
-* Shift Planning
-* Workforce Allocation
-* Performance Monitoring
-* Employee Training
-* Cross-Functional Coordination
-* Problem Solving
-* Decision Making
-* Team Leadership
-* Production Meeting Coordination
-* Operational Reporting
+Research presented at an IEEE international conference.
 
----
+### Multi-Class Retinal Disease Detection Using GAN
+
+Developed an AI-based retinal disease detection system using deep learning and Generative Adversarial Networks.
+
+Worked with retinal image datasets and deep learning architectures including MobileNet and Xception for multi-class disease classification.
+
+Applied image preprocessing, augmentation, model training, and performance evaluation techniques.
+
+Research presented at an IEEE international conference.
+
+## Experience
+
+### Data Engineering
+
+Built and maintained ETL and ELT data pipelines using Python, SQL, Apache Airflow, AWS Glue, and cloud-based data platforms.
+
+Worked with structured and semi-structured data from relational databases, APIs, and flat-file sources.
+
+Developed data validation, reconciliation, transformation, and quality-control processes to improve data reliability.
+
+Worked with cloud data warehouses and databases including Amazon Redshift, Snowflake, PostgreSQL, MySQL, and MongoDB.
+
+### Production and Operations
+
+Experienced in production planning, manufacturing operations, inventory coordination, material management, process improvement, and cross-functional operations.
+
+Worked with production, quality, maintenance, procurement, warehouse, supply chain, and management teams to support operational performance.
+
+Applied process improvement principles including 5S, Kaizen, SOP standardization, productivity monitoring, and corrective-action management.
+
+## Research Experience
+
+Presented research at IEEE international conferences in artificial intelligence, computer vision, deep learning, and medical imaging.
+
+Worked on research involving automatic license plate identification, retinal disease detection, Generative Adversarial Networks, computer vision, and machine learning.
+
+Developed and evaluated AI models using real-world datasets and modern deep learning architectures.
 
 ## Technical Skills
 
-### Manufacturing and Production
+### Programming and Software
 
-Production Planning • Production Scheduling • Manufacturing Operations • Shop-Floor Management • Capacity Planning • Work Order Management • Process Improvement • Lean Manufacturing • 5S • Kaizen
+Python | SQL | PySpark | JavaScript | Bash | Git | Linux
 
-### Quality and Operations
+### Data Engineering
 
-Quality Control • Root Cause Analysis • CAPA • SOP • Process Standardization • Scrap Reduction • Rework Reduction • Downtime Analysis • Productivity Improvement • EHS
+ETL/ELT | Apache Spark | PySpark | Apache Airflow | Apache Kafka | dbt | Data Modeling | Data Warehousing | Data Quality
 
-### Supply Chain
+### Cloud Technologies
 
-Material Planning • Inventory Management • Procurement Coordination • Warehouse Operations • Material Requirement Planning • Production Control • Supply Chain Coordination
+AWS | Azure | Google Cloud Platform | Amazon S3 | AWS Glue | Amazon Redshift | AWS Lambda | CloudWatch | BigQuery
 
-### Systems and Reporting
+### Machine Learning and AI
 
-SAP • ERP • MRP • Microsoft Excel • Production MIS • Data Analysis • Production Reporting • Inventory Tracking • Manufacturing Documentation
+Machine Learning | Deep Learning | Generative AI | RAG | NLP | Computer Vision | GANs | SentenceTransformers | Scikit-learn | TensorFlow | PyTorch
 
----
+### Frameworks and Tools
 
-## Professional Strengths
+FastAPI | React | Docker | Git | REST APIs | Power BI | Tableau
 
-* Strong understanding of end-to-end manufacturing and production operations
-* Experience coordinating production schedules, manpower, machines, and materials
-* Ability to identify production bottlenecks and implement practical corrective actions
-* Strong cross-functional coordination with Quality, Maintenance, Procurement, Warehouse, and Supply Chain teams
-* Experience monitoring production KPIs and operational performance
-* Focus on continuous improvement, safety, quality, productivity, and cost control
-* Strong leadership and shop-floor team management capabilities
+### Databases and Warehouses
 
----
+PostgreSQL | MySQL | MongoDB | Snowflake | Amazon Redshift | BigQuery | ChromaDB | SQLite
 
-## Career Focus
+## Research Publications
 
-I am interested in opportunities in:
+### Automatic License Plate Identification
 
-Production Management • Production Control • Manufacturing Operations • Production Planning • Operations Management • Supply Chain • Process Improvement • Manufacturing Engineering
+IEEE ICCCIS 2023
 
-My goal is to contribute my manufacturing experience while expanding my knowledge of modern production systems, automation, operational excellence, and advanced manufacturing practices.
+Research focused on automatic license plate identification using YOLOv8 and EfficientNet-B7.
 
----
+### Multi-Class Retinal Disease Detection Using GAN
+
+IEEE ICCCI 2024
+
+Research focused on deep learning and GAN-based approaches for multi-class retinal disease detection.
+
+## Achievements
+
+- Presented research at IEEE international conferences
+- Published research in computer vision, deep learning, and medical imaging
+- Built multiple Data Engineering, Generative AI, RAG, Machine Learning, and full-stack applications
+- Developed hands-on experience across AWS, Azure, GCP, Data Engineering, Analytics, and Artificial Intelligence
+- Combined production and operational experience with modern data and AI technologies
+
+## Certifications
+
+- AWS Cloud and Data Engineering Certifications
+- Python and SQL Certifications
+- Machine Learning and Artificial Intelligence Certifications
+- Data Analytics and Visualization Certifications
 
 ## Connect With Me
 
-<p align="center">
+LinkedIn: YOUR_LINKEDIN_URL
 
-<a href="YOUR_LINKEDIN_URL" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+Email: YOUR_EMAIL_ADDRESS
 
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/alwaldhanashree03" target="_blank">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-## GitHub Analytics
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=alwaldhanashree03&show_icons=true&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=alwaldhanashree03&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alwaldhanashree03&layout=compact&hide_border=true"/>
-
-</p>
-
----
-
-## Profile Views
-
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=alwaldhanashree03&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+GitHub: https://github.com/alwaldhanashree03
